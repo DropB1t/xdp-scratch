@@ -19,7 +19,7 @@ struct {
     __uint(max_entries, 2);
 } ip_count_map SEC(".maps");
 
-SEC("xdp_count_ipv4")
+SEC("xdp")
 int xdp_count_ipv4(struct xdp_md *ctx)
 {
     void *data_end = (void *)(long)ctx->data_end;
